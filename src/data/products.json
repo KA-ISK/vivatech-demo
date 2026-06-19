@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "Terre d'Hermès",
+      "category": "parfum",
+      "subcategory": "Eau de Parfum",
+      "quantity": 42,
+      "price": 105,
+      "variants": ["50ml", "100ml", "150ml"],
+      "description": "Fragrance boisée et minérale"
+    },
+    {
+      "id": "P002",
+      "name": "Jour d'Hermès",
+      "category": "parfum",
+      "subcategory": "Eau de Parfum",
+      "quantity": 8,
+      "price": 115,
+      "variants": ["50ml", "85ml"],
+      "description": "Fragrance florale et lumineuse"
+    },
+    {
+      "id": "P003",
+      "name": "Un Jardin sur le Nil",
+      "category": "parfum",
+      "subcategory": "Eau de Toilette",
+      "quantity": 0,
+      "price": 95,
+      "variants": ["50ml", "100ml"],
+      "description": "Fragrance végétale et fraîche"
+    },
+    {
+      "id": "P004",
+      "name": "Twilly d'Hermès",
+      "category": "parfum",
+      "subcategory": "Eau de Parfum",
+      "quantity": 17,
+      "price": 110,
+      "variants": ["30ml", "50ml", "85ml"],
+      "description": "Fragrance florale et épicée"
+    },
+    {
+      "id": "P005",
+      "name": "H24",
+      "category": "parfum",
+      "subcategory": "Eau de Toilette",
+      "quantity": 35,
+      "price": 100,
+      "variants": ["50ml", "100ml"],
+      "description": "Fragrance végétale et contemporaine"
+    },
+    {
+      "id": "P006",
+      "name": "Galop d'Hermès",
+      "category": "parfum",
+      "subcategory": "Eau de Parfum",
+      "quantity": 5,
+      "price": 270,
+      "variants": ["50ml"],
+      "description": "Fragrance cuirée et florale"
+    },
+    {
+      "id": "P007",
+      "name": "Calèche",
+      "category": "parfum",
+      "subcategory": "Eau de Toilette",
+      "quantity": 0,
+      "price": 85,
+      "variants": ["50ml", "100ml"],
+      "description": "Fragrance florale et poudrée"
+    },
+    {
+      "id": "P008",
+      "name": "Kelly 28",
+      "category": "maroquinerie",
+      "subcategory": "Sac à main",
+      "quantity": 3,
+      "price": 8500,
+      "variants": ["Noir", "Étoupe", "Gold"],
+      "description": "Sac iconique en cuir Togo"
+    },
+    {
+      "id": "P009",
+      "name": "Birkin 30",
+      "category": "maroquinerie",
+      "subcategory": "Sac à main",
+      "quantity": 1,
+      "price": 9200,
+      "variants": ["Noir", "Havane"],
+      "description": "Sac emblématique en cuir Clémence"
+    },
+    {
+      "id": "P010",
+      "name": "Constance 18",
+      "category": "maroquinerie",
+      "subcategory": "Sac à bandoulière",
+      "quantity": 7,
+      "price": 5400,
+      "variants": ["Étoupe", "Or", "Rouge"],
+      "description": "Mini sac avec fermeture H"
+    },
+    {
+      "id": "P011",
+      "name": "Evelyne III 29",
+      "category": "maroquinerie",
+      "subcategory": "Sac à bandoulière",
+      "quantity": 0,
+      "price": 2100,
+      "variants": ["Noir", "Étoupe", "Bleu"],
+      "description": "Sac d'équitation contemporain"
+    },
+    {
+      "id": "P012",
+      "name": "Garden Party 30",
+      "category": "maroquinerie",
+      "subcategory": "Cabas",
+      "quantity": 12,
+      "price": 1750,
+      "variants": ["Naturel/Noir", "Naturel/Marine"],
+      "description": "Cabas en toile Negonda"
+    },
+    {
+      "id": "P013",
+      "name": "Roulis 23",
+      "category": "maroquinerie",
+      "subcategory": "Sac à main",
+      "quantity": 4,
+      "price": 4200,
+      "variants": ["Noir", "Veau Swift"],
+      "description": "Sac graphique avec fermoir H"
+    },
+    {
+      "id": "P014",
+      "name": "Picotin Lock 18",
+      "category": "maroquinerie",
+      "subcategory": "Sac seau",
+      "quantity": 9,
+      "price": 2600,
+      "variants": ["Étoupe", "Nata", "Bleu Brume"],
+      "description": "Sac seau en cuir Clémence"
+    },
+    {
+      "id": "P015",
+      "name": "Lindy 30",
+      "category": "maroquinerie",
+      "subcategory": "Sac à main",
+      "quantity": 2,
+      "price": 5800,
+      "variants": ["Étoupe", "Gold", "Bleu"],
+      "description": "Sac souple bicolore"
+    }
+  ]
+}
